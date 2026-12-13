@@ -106,4 +106,4 @@ Probabilidad (P) e impacto (I) se califican de 1 a 3. **Riesgo = P × I.**
 
 ## 6. Siguiente proyecto
 
-Este diseño se reutiliza en [gestión de riesgos y continuidad](https://github.com/viza11) (en construcción): registro de riesgos, análisis de impacto (BIA) y plan de respuesta a incidentes del mismo sistema.
+Este diseño se reutiliza en [gestión de riesgos y continuidad](https://github.com/viza11/gestion-riesgos-continuidad-ciber): registro de riesgos, análisis de impacto (BIA) y plan de respuesta a incidentes del mismo sistema.
